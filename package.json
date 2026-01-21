@@ -50,7 +50,7 @@
     "is-empty": "^1.2.0",
     "jquery": "^3.6.1",
     "jsontoxml": "^1.0.1",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.17.23",
     "mini-css-extract-plugin": "^2.6.1",
     "moment-from-now": "0.0.4",
     "prettier": "^2.7.1",
